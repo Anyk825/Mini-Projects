@@ -21,12 +21,19 @@ Each project has a separate folder which includes 2 files in it:
 
 - Data set contains files audio from RAVDESS, CREMA-D, SAVEE, TESS databases. Data consist of following 7 emotion classes Angry, Happy, Sad, Neutral, Fearful, Disgusted, Surprised Recordings are in .wav format. They were split into Train/Dev/Test set by me in the jupyter notebook. 
 
-4) Sound Classification: https://huggingface.co/datasets/danavery/urbansound8K
+4) Sound Classification: https://www.kaggle.com/datasets/chrisfilo/urbansound8k
 
 - This dataset contains 8732 labeled sound excerpts (<=4s) of urban sounds from 10 classes: air_conditioner, car_horn, children_playing, dog_bark, drilling, enginge_idling, gun_shot, jackhammer, siren, and street_music. They were split into Train/Dev/Test set by me in the jupyter notebook.
 
 ## Models Used:
 
-1) Wav2Vec2
-2) Whisper
-3) KenLM
+1) Wav2Vec2-base: https://huggingface.co/facebook/wav2vec2-base-960h
+   
+2) Whisper-small: https://huggingface.co/openai/whisper-small
+
+3) Librispeech 4-gram LM: https://www.kaggle.com/datasets/tuannguyenvananh/librispeech-4gram-language-mode
+
+4) Wav2vec2 (For SER): https://huggingface.co/superb/wav2vec2-large-superb-er
+
+5) HuBERT: http://huggingface.co/superb/hubert-base-superb-ks
+
