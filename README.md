@@ -24,3 +24,9 @@ Each project has a separate folder which includes 2 files in it:
 4) Sound Classification: https://huggingface.co/datasets/danavery/urbansound8K
 
 - This dataset contains 8732 labeled sound excerpts (<=4s) of urban sounds from 10 classes: air_conditioner, car_horn, children_playing, dog_bark, drilling, enginge_idling, gun_shot, jackhammer, siren, and street_music. They were split into Train/Dev/Test set by me in the jupyter notebook.
+
+## Models Used:
+
+1) Wav2Vec2
+2) Whisper
+3) KenLM
