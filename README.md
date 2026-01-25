@@ -1,5 +1,10 @@
 # Mini-Projects
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow)
+![Kaggle](https://img.shields.io/badge/Kaggle-Notebook%20Ready-20BEFF)
+
 This repository contains a collection of **mini-projects completed during my Master’s program**, focused on **speech processing and audio understanding**.  
 The projects span **Automatic Speech Recognition (ASR)**, **Speech Emotion Recognition (SER)**, and **Environmental Sound Classification**, with applications in **medical** and **conversational** domains.
 
