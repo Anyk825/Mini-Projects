@@ -133,6 +133,5 @@ All experimental results and insights are discussed in the corresponding project
 
 For questions, feedback, or collaboration:
 
-- 📧 Email: 202411001@dau.ac.in  
-- 📧 Email: aniket25403@gmail.com  
-- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/aniket-pandey-494470216/)
+- Email: 202411001@dau.ac.in  (or) aniket25403@gmail.com  
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/aniket-pandey-494470216/)
