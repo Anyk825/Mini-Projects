@@ -1,0 +1,38 @@
+# Core
+python>=3.8
+numpy
+pandas
+scipy
+
+# Deep Learning
+torch
+torchaudio
+torchvision
+
+# Hugging Face
+transformers
+datasets
+huggingface-hub
+
+# Audio Processing
+librosa
+soundfile
+audioread
+resampy
+
+# Evaluation
+scikit-learn
+jiwer
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+pyyaml
+
+# Jupyter
+jupyter
+notebook
+ipykernel
