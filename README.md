@@ -11,7 +11,16 @@ Each project has a separate folder which includes 2 files in it:
 
 1) Conversation-ASR: https://github.com/babylonhealth/primock57
 
-The dataset consists of 57 mock medical primary care consultations held over 5 days by 7 Babylon clinicians and 57 Babylon employees acting as patients, using case cards with presenting complaints, symptoms, medical & general history etc.
+The dataset consists of 57 mock medical primary care consultations held over 5 days by 7 Babylon clinicians and 57 Babylon employees acting as patients, using case cards with presenting complaints, symptoms, medical & general history etc. They were split into Train/Dev/Test set by me in the jupyter notebook.
 
 2) Medical-ASR: https://www.kaggle.com/datasets/paultimothymooney/medical-speech-transcription-and-intent
-8.5 hours of audio utterances paired with text for common medical symptoms.
+
+8.5 hours of audio utterances paired with text for common medical symptoms. Test/Dev/Train split is already done in the given dataset.
+
+3) Speech Emotion Recognition: https://www.kaggle.com/datasets/uldisvalainis/audio-emotions/data
+
+Data set contains files audio from RAVDESS, CREMA-D, SAVEE, TESS databases. Data consist of following 7 emotion classes Angry, Happy, Sad, Neutral, Fearful, Disgusted, Surprised Recordings are in .wav format. They were split into Train/Dev/Test set by me in the jupyter notebook. 
+
+4) Sound Classification: https://huggingface.co/datasets/danavery/urbansound8K
+
+This dataset contains 8732 labeled sound excerpts (<=4s) of urban sounds from 10 classes: air_conditioner, car_horn, children_playing, dog_bark, drilling, enginge_idling, gun_shot, jackhammer, siren, and street_music. They were split into Train/Dev/Test set by me in the jupyter notebook.
