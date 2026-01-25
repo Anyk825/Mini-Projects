@@ -12,7 +12,7 @@ Each project is organized into a **separate folder** and includes:
 
 ---
 
-## 📂 Projects Overview
+## Projects Overview
 
 The repository includes the following projects:
 
@@ -23,7 +23,7 @@ The repository includes the following projects:
 
 ---
 
-## 🗂️ Datasets Used
+## Datasets Used
 
 ### 1. Conversational ASR
 **Dataset:** Primock57  
@@ -90,7 +90,7 @@ https://www.kaggle.com/datasets/chrisfilo/urbansound8k
 
 ---
 
-## 🤖 Models & Pretrained Checkpoints
+## Models & Pretrained Checkpoints
 
 The following pretrained models and language models were used across the projects:
 
@@ -111,7 +111,7 @@ The following pretrained models and language models were used across the project
 
 ---
 
-## 📊 Evaluation & Analysis
+## Evaluation & Analysis
 
 Depending on the task, the notebooks include:
 
@@ -124,10 +124,10 @@ All experimental results and insights are discussed in the corresponding project
 
 ---
 
-## 📬 Contact
+## Contact
 
 For questions, feedback, or collaboration:
 
 - 📧 Email: 202411001@dau.ac.in  
 - 📧 Email: aniket25403@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/aniket-pandey-494470216/
+- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/aniket-pandey-494470216/)
