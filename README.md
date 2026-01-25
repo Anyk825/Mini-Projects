@@ -37,3 +37,5 @@ Each project has a separate folder which includes 2 files in it:
 
 5) HuBERT: http://huggingface.co/superb/hubert-base-superb-ks
 
+
+For any queries you can contact me at: 202411001@dau.ac.in/aniket25403@gmail.com/[LinkedIn](https://www.linkedin.com/in/aniket-pandey-494470216/)
